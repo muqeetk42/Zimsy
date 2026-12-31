@@ -9,7 +9,7 @@ export function CollectionGrid({ favourites, onToggle, onCollection }: Props) {
       <div className="collection-grid">
         {collections.map(item => <article className="collection-card" key={item.id}>
           <div className="collection-image">
-            <button className="image-hit" aria-label={`Explore ${item.name}`} onClick={() => onCollection(item)}><Image src={item.image} alt={item.alt} fill sizes="(max-width: 600px) 80vw, 32vw"/></button>
+            <button className="image-hit" aria-label={`Explore ${item.name}`} onClick={() => onCollection(item)}><Image src={item.image} alt={item.alt} fill sizes="(max-width: 600px) 45vw, 32vw"/></button>
             <button className="round-button floating-save" aria-label={`${favourites.includes(item.id) ? "Remove" : "Save"} ${item.name}`} aria-pressed={favourites.includes(item.id)} onClick={() => onToggle(item.id)}><Heart filled={favourites.includes(item.id)}/></button>
           </div>
           <button className="collection-title" onClick={() => onCollection(item)}>{item.name}</button>
